@@ -3,8 +3,8 @@ class Opentab < Formula
 
   desc "Local OpenCode cost explorer / dashboard TUI"
   homepage "https://github.com/hamidi-dev/opentab"
-  url "https://github.com/hamidi-dev/opentab/archive/refs/tags/v1.37.0.tar.gz"
-  sha256 "d2ac55c776f39e6061cac8af2746bec26957e192d3445ce549d182f6d0bf396a"
+  url "https://github.com/hamidi-dev/opentab/archive/refs/tags/v1.37.1.tar.gz"
+  sha256 "1de19755047753bcfce0ba11643a330e7d96543b01e6a6e1d2788b588a69acc6"
   license "MIT"
 
   depends_on "python@3.12"
